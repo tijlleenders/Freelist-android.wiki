@@ -1,5 +1,9 @@
 Keeping the design principles (see README.md).
 
+Cascadeing tree-structure for to-do's (they add up to higher level).
+Being able to see other's freelist and assign/receive/collaborate directly.
+Sync with other devices or to your own server.
+
 ### Future use-cases for the same app/structure (that can be shared with (or forked à la Git by) other users):
 * freelist manual
 * quotes
