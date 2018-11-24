@@ -3,7 +3,7 @@ Architecture matters.
 https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html 
 http://butunclebob.com/ArticleS.UncleBob.PrinciplesOfOod
 
-"Top/Inner" layers depend on lower layers, never the other way around."
+Dependencies should be in the direction of increasing abstraction.
 
 "Top/Inner" in this case == more abstract; 
 business logic should not depend on a database implementation.
