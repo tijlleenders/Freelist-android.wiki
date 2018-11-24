@@ -16,10 +16,12 @@ Business logic shouldn't even know about the implementation.
 --------------------------
 ###   ViewModel per Activity
 --------------------------
-### UseCase class per application use-case to pass data (in one or the other direction)
+### Business Entities
+### Domain Use Cases (They contain the logic that isn’t constrained only to one entity but handles more of them.)
+### Application Use Cases to pass data (in one or the other direction) (How to easily differentiate/separate from Domain Use Cases?)
 --------------------------
-### Repository is defined as Interface so UseCases can use it as output port 
-https://martinfowler.com/eaaCatalog/repository.html 
+### Repository is defined as an Interface that Use Cases can use as an output port
+#### https://martinfowler.com/eaaCatalog/repository.html 
 --------------------------
 ### Data layer(s) with Interface (EntryDao Interface for Room/SQL Database)
 
