@@ -17,13 +17,20 @@ Business logic shouldn't even know about the implementation.
 ###   ViewModel per Activity
 --------------------------
 ### Business Entities
-### Domain Use Cases (They contain the logic that isn’t constrained only to one entity but handles more of them.)
-### Application Use Cases to pass data (in one or the other direction) (How to easily differentiate/separate from Domain Use Cases?)
+### Domain Use Cases
+
+They contain the logic that isn’t constrained only to one entity but handles more of them.
+### Application Use Cases
+
+Used to pass data (in one or the other direction).
+How to easily differentiate/separate from Domain Use Cases?
+
 --------------------------
 ### Repository is defined as an Interface that Use Cases can use as an output port
 #### https://martinfowler.com/eaaCatalog/repository.html 
 --------------------------
 ### Data layer(s) with Interface (EntryDao Interface for Room/SQL Database)
+### Sync with remote server
 
 ![3tier vs Clean](https://five.agency/wp-content/uploads/2016/11/Graph-5.png)
 https://five.agency/android-architecture-part-2-clean-architecture/
