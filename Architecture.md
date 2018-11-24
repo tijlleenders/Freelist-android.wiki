@@ -16,8 +16,10 @@ Business logic shouldn't even know about the implementation.
 --------------------------
 ###   ViewModel per Activity
 --------------------------
-### Repository with Interface https://martinfowler.com/eaaCatalog/repository.html 
 ### UseCase class per application use-case to pass data (in one or the other direction)
+--------------------------
+### Repository is defined as Interface so UseCases can use it as output port 
+https://martinfowler.com/eaaCatalog/repository.html 
 --------------------------
 ### Data layer(s) with Interface (EntryDao Interface for Room/SQL Database)
 
