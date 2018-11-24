@@ -17,3 +17,4 @@ Sync with other devices or to your own server.
 * goals in life
 * wicked problems
 * confront your boss with any unrealistic expectations
+* ads (ie real-estate, cars, etc)
