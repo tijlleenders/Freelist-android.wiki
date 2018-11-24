@@ -22,3 +22,4 @@ Business logic shouldn't even know about the implementation.
 ### Data layer(s) with Interface (EntryDao Interface for Room/SQL Database)
 
 ![3tier vs Clean](https://five.agency/wp-content/uploads/2016/11/Graph-5.png)
+https://five.agency/android-architecture-part-2-clean-architecture/
