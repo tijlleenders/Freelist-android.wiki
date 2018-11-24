@@ -23,3 +23,4 @@ Business logic shouldn't even know about the implementation.
 
 ![3tier vs Clean](https://five.agency/wp-content/uploads/2016/11/Graph-5.png)
 https://five.agency/android-architecture-part-2-clean-architecture/
+https://five.agency/android-architecture-part-3-applying-clean-architecture-android/
