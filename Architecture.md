@@ -37,3 +37,8 @@ https://five.agency/android-architecture-part-2-clean-architecture/
 https://five.agency/android-architecture-part-3-applying-clean-architecture-android/
 
 https://raw.githubusercontent.com/bufferapp/android-clean-architecture-boilerplate/master/art/architecture.png
+
+https://softwareengineering.stackexchange.com/questions/371966/is-clean-architecture-by-bob-martin-a-rule-of-thumb-for-all-architectures-or-i :
+"The Clean Architecture is largely Robert C. Martin's re-branding and evolution of related approaches like the Onion Architecture by Jeffrey Palermo (2008) and the Hexagonal Architecture (“Ports and Adapters”) by Alistair Cockburn and others (< 2008).
+
+Different problems have different requirements. The Clean Architecture and related approaches turn decoupling, flexibility, and dependency inversion up to eleven, but sacrifice simplicity. This is not always a good deal."
