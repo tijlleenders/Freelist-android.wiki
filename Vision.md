@@ -13,7 +13,7 @@ Also, by putting all activities into a hierarchy which ultimately links to goals
 * freelist manual
 * quotes
 * courses
-* share tips about any area of interest (raising kids, dating, sailing, chess, making the world a better place, etc)
+* find like-minded people and share tips about any area of interest (raising kids, dating, sailing, chess, making the world a better place, etc)
 * recipes + ingredients + 1 view for shopping
 * shopping + reviews (x stars)
 * shopping lists
