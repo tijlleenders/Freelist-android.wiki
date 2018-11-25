@@ -5,6 +5,11 @@ Being able to see other's freelist and assign/receive/collaborate directly.
 Sync with other devices or to your own server.
 
 ### Future use-cases for the same app/structure (that can be shared with (or forked à la Git by) other users):
+* goals in life
+
+By stating goals in life and repeatedly interacting with this list it subconciously reinforces/guides you in all your actions (like a morning prayer, which works even for atheists)
+
+Also, by putting all activities into a hierarchy which ultimately links to goals in life (or not!) you will get insight into how aligned your actions are with your life aspirations.
 * freelist manual
 * quotes
 * courses
@@ -14,7 +19,6 @@ Sync with other devices or to your own server.
 * news feeds
 * email / messages
 * clothes list (last completed) + 1 view for today combo's
-* goals in life
 * wicked problems
 * confront your boss with any unrealistic expectations
 * ads (ie real-estate, cars, etc)
