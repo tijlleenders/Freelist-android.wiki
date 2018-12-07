@@ -10,6 +10,7 @@ Sync with other devices or to your own server.
 By stating goals in life and repeatedly interacting with this list it subconciously reinforces/guides you in all your actions (like a morning prayer, which works even for atheists)
 
 Also, by putting all activities into a hierarchy which ultimately links to goals in life (or not!) you will get insight into how aligned your actions are with your life aspirations.
+* setting time budgets for todo's/activities (for yourself, team members, children, students, etc)
 * freelist manual
 * quotes
 * courses
@@ -19,6 +20,7 @@ Also, by putting all activities into a hierarchy which ultimately links to goals
 * shopping lists
 * news feeds
 * email / messages
+* monitoring of feed consumption (news/email/facebook/youtube/etc)
 * clothes list (last completed) + 1 view for today combo's
 * wicked problems
 * confront your boss with any unrealistic expectations
