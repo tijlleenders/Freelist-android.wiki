@@ -10,7 +10,8 @@ Sync with other devices or to your own server.
 By stating goals in life and repeatedly interacting with this list it subconciously reinforces/guides you in all your actions (like a morning prayer, which works even for atheists)
 
 Also, by putting all activities into a hierarchy which ultimately links to goals in life (or not!) you will get insight into how aligned your actions are with your life aspirations.
-* setting time budgets for todo's/activities (for yourself, team members, children, students, etc)
+* setting time budgets for todo's/activities (for yourself, team members, children, students, bosses, etc)
+This helps avoid unrealistic asks/expectations or keeps someone from spending more time than suitable on a group of activities)
 * freelist manual
 * quotes
 * courses
