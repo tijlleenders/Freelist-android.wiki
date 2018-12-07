@@ -4,6 +4,7 @@ https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html
 http://butunclebob.com/ArticleS.UncleBob.PrinciplesOfOod
 
 Dependencies should be in the direction of increasing abstraction.
+An abstraction should not depend on an implementation detail (ie a database, a UI, device hardware).
 
 "Top/Inner" in this case == more abstract; 
 business logic should not depend on a database implementation.
@@ -16,17 +17,17 @@ Business logic shouldn't even know about the implementation.
 --------------------------
 ###   ViewModel per Activity
 --------------------------
-### Business Entities
-### Domain Use Cases
-
+### Domain Use Cases (don't depend on repositories and don't know about data layer)
 They contain the logic that isn’t constrained only to one entity but handles more of them.
-### Application Use Cases
+### Business Entities
 
+### Application Use Cases
 Used to pass data (in one or the other direction).
 How to easily differentiate/separate from Domain Use Cases?
 
 --------------------------
 ### Repository is defined as an Interface that Use Cases can use as an output port
+The repository is passed to the use case as an argument, and the insides of the UseCase are decoupled from the repository by coding to the interface, not the implementation.
 #### https://martinfowler.com/eaaCatalog/repository.html 
 --------------------------
 ### Data layer(s) with Interface (EntryDao Interface for Room/SQL Database)
