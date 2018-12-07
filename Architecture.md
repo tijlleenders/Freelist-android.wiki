@@ -26,8 +26,9 @@ Used to pass data (in one or the other direction).
 How to easily differentiate/separate from Domain Use Cases?
 
 --------------------------
-### Repository is defined as an Interface that Use Cases can use as an output port
-The repository is passed to the use case as an argument, and the insides of the UseCase are decoupled from the repository by coding to the interface, not the implementation.
+### Repository is defined as an Interface that Use Cases can use
+The repository is passed to the use case as an argument.
+The insides of the UseCase are decoupled from the repository by coding to the interface, not the implementation.
 #### https://martinfowler.com/eaaCatalog/repository.html 
 --------------------------
 ### Data layer(s) with Interface (EntryDao Interface for Room/SQL Database)
