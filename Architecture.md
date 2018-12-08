@@ -44,3 +44,29 @@ https://softwareengineering.stackexchange.com/questions/371966/is-clean-architec
 "The Clean Architecture is largely Robert C. Martin's re-branding and evolution of related approaches like the Onion Architecture by Jeffrey Palermo (2008) and the Hexagonal Architecture (“Ports and Adapters”) by Alistair Cockburn and others (< 2008).
 
 Different problems have different requirements. The Clean Architecture and related approaches turn decoupling, flexibility, and dependency inversion up to eleven, but sacrifice simplicity. This is not always a good deal."
+
+
+# On organizing the solution
+https://fernandocejas.com/2018/05/07/architecting-android-reloaded/
+* Prove + Enforce decoupling between layers by putting them into different modules
+* Modularize even packages
+"Code/package organization is one of the key factors of a good architecture: package structure is the very first thing encountered by a programmer when browsing source code. Everything flows from it. Everything depends on it."
+
+
+"My second tip is to have a core module which will have these main responsitilities:
+
+* Handle global dependency injection.
+* Contain extension functions.
+* Contain the main framework abstractions.
+* Initiate in the main application common 3rd party libraries like Analytics, Crash Reporting, etc."
+
+
+# "These are the main benefits of Modularization:
+
+* Faster Build Time.
+* Package cohesion.
+* Re-usability of common functionality.
+* Conflicts reduction (especially when working with git flows).
+* Feature encapsulation.
+* More controlled dependendencies.
+* Team work: collaboration between teams."
