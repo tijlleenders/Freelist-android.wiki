@@ -1,0 +1,1 @@
+Approach to commands and events. Todo.
