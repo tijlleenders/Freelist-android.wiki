@@ -1,6 +1,14 @@
-Keeping the design principles (see README.md).
+## Vision
+Freelist envisions to be a platform for planning and realizing your purpose(s).
 
-Cascading tree-structure for to-do's (they add up to higher level).
+The first phase is in the form of a todo-app for a single individual.
+
+The second phase will be collaborative.
+
+
+There are specific design principles in the README.md.
+
+Cascading tree-structure for to-do's (they add up to higher level goal/purpose).
 Being able to see other's freelist and assign/receive/collaborate directly.
 Sync with other devices or to your own server.
 
