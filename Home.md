@@ -10,7 +10,7 @@ The first phase is in the form of a todo-app for a single individual.
 The second phase will be collaborative.
 
 
-There are specific design principles in the README.md.
+There are specific design principles in the [README.md](https://github.com/tijlleenders/Freelist-android/blob/development/README.md).
 
 Cascading tree-structure for to-do's (they add up to higher level goal/purpose).
 Being able to see other's freelist and assign/receive/collaborate directly.
