@@ -32,7 +32,10 @@ Sync with other devices or to your own server.
 * shopping lists
 * news feeds
 * email / messages
+* birthday/wedding/gift lists (where people can tick off so nobody shows up with same gift)
 * monitoring of feed consumption (news/email/facebook/youtube/etc)
+* pro-con list
+* reserving time-slots of a resource collaboratively (ie car/bike/boat-sharing or even conference rooms/equipment)
 * clothes list (last completed) + 1 view for today combo's
 * wicked problems
 * ads (ie real-estate, cars, etc)
