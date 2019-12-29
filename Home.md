@@ -39,3 +39,9 @@ Sync with other devices or to your own server.
 * clothes list (last completed) + 1 view for today combo's
 * wicked problems
 * ads (ie real-estate, cars, etc)
+* bucket lists
+* travel itineraries / plane / train schedules / bookings
+* construction / garden / projects / etc planning
+* 10 best / worst lists
+* surveys / voting
+* daily cartoons / quotes / learning a new language snippets
