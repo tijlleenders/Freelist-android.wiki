@@ -32,8 +32,8 @@ An **Event** expresses **a state changes to a single entity** that has **already
 **Consequences:**
 * Because events have **already happened** they are final => you can only make corrections with new Commands causing new Events, just like in accounting
 * If multiple events logically occur **together** they need to be persisted together - or not happen at all (design decision: persistence is the proof of existence)
-* An event contains all the information necessary to be applied to an Entity/Aggregate and recreate the state changes
-* Reversing state changes expressed by the Event is only possible if the Event stores the before _and_ after state (design decision: store the before and after state to allow for a consistent undo experience)
+* An event contains all the information necessary to be applied to an Entity/Aggregate and recreate the state changes. This starts with the identifier of the Entity/Aggregate it 'belongs' to.
+* Reversing state changes expressed by the Event is only possible if the Event stores the before _and_ after state (design decision: store only the after state in an event to avoid complexity and redundancy; for a consistent undo experience the previous state has to be retrieved by searching for the previous event affecting the state element)
 
 
 # Commands and corresponding Events
