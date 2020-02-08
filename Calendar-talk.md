@@ -19,7 +19,7 @@ This is a goal during a specific time period. Like for example a diet or fasting
 
 # Repeatability
 Any Todo is repeatable.\
-Only schedule-constrained goals are repeatable, except if the only constraints are a start(+ end) date.
+Only schedule-constrained goals are repeatable, except if the only constraints are a start(+ due) date.
 
 # Schedule preferences
 * Min/Max hours+minutes
@@ -31,9 +31,9 @@ Only schedule-constrained goals are repeatable, except if the only constraints a
     * Afternoons
     * Evenings
     * At night
-* Start/end (**NB:** End-Start >= Duration)
+* Start/due (**NB:** Due-Start >= Duration)
     * Start date
-    * End date (optional)
+    * Due date (optional and != End date, which is never explicitly defined except when they coincide)
 
 
-**NB:** Start/end date are not defined on the same level in the UI as the other Schedule preferences.
+**NB:** Start/due date are not defined on the same level in the UI as the other Schedule preferences.
