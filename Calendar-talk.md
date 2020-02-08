@@ -5,21 +5,35 @@ Scheduling to your calendar can be done:
 * indirectly via a (shared/published) template\
 \
 Also, you can do the same on someone else's calendar but then it would be a scheduling request.
+
+# Types of Freelists
+* **Todo's** == Freelist with a duration
+    * **Todo** (regular)
+    * **Schedule constrained Todo**\
+**NB:** If it exceeds the scheduling constraints it is split into multiple sub-Todo's.
+* **Goals** == Freelist without a duration
+    * **Goal** (regular)\
+This would be something which (for the foreseeable future) will always be a goal, independent of the time, like "Be happy".
+    * **Schedule constrained Goal**\
+This is a goal during a specific time period. Like for example a diet or fasting period where you adjust your eating habits during the day.
+
 # Repeatability
 Any Todo is repeatable.\
-Only time-specific goals are repeatable.
+Only schedule-constrained goals are repeatable, except if the only constraints are a start(+ end) date.
 
-# Types of Appointments
-* Continuous goal\
-This would be something which (for the foreseeable future) will always be a goal, independent of the time, like "Be happy".\
-A continuous goal does not have a duration.
-* Time-specific goal\
-This is a goal during a specific time period. Like for example a diet or fasting period where you adjust your eating habits during the day.\
-A time-specific goal does not have a duration.
-* Time-specific splittable task\
-Time-specific Todo with a duration.\
-If it exceeds the scheduling constraints it is split into multiple sub-Todo's.
-* Time-independent task\
-Todo with a duration but without scheduling constraints.
-\
-All Appointments modify the due date, except for the Time-independent task.
+# Schedule preferences
+* Min/Max hours+minutes
+    * Per day (optional)
+    * Per week (optional)
+* Day(s) of the week
+* Time(s) of day
+    * Mornings
+    * Afternoons
+    * Evenings
+    * At night
+* Start/end (**NB:** End-Start >= Duration)
+    * Start date
+    * End date (optional)
+
+
+**NB:** Start/end date are not defined on the same level in the UI as the other Schedule preferences.
